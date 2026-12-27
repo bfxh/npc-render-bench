@@ -2,6 +2,7 @@
 name = "npc-render-bench"
 version = "0.1.0"
 edition = "2021"
+rust-version = "1.101"
 description = "2D/3D NPC 大规模实时渲染基准（wgpu + winit）"
 publish = false
 
